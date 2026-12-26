@@ -1,11 +1,18 @@
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+
 function App() {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-purple-50">
-      <h1 className="text-4xl font-bold text-purple-700">
-        Welcome to SkillSwap
-      </h1>
+    <div className="min-h-screen bg-white text-gray-900">
+     
+     <Navbar />
+
+     <main>
+      <Hero />
+     </main>
+
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
