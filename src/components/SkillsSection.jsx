@@ -11,7 +11,7 @@ function SkillsSection() {
             description: "Learn to build websites using modern technologies."
         },
         {
-            id: 1,
+            id: 2,
             name: "Graphic Design",
             description: "Create attractive designs and visual content."
         },

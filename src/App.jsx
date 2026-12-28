@@ -1,6 +1,7 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import SkillsSection from "./components/SkillsSection";
+import SkillForm from "./components/SkillForm";
 
 function App() {
   return (
@@ -10,6 +11,7 @@ function App() {
      <Navbar />
       <Hero />
       <SkillsSection />
+      <SkillForm />
       </>
      
     </div>
