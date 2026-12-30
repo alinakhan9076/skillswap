@@ -8,7 +8,7 @@ function Navbar() {
                     SkillSwap
                 </a>
 
-                <div className="flex items-center gap-8">
+                <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-8">
 
                     <a href="#home"
                     className="text-gray-700 hover:text-violet-700 font-medium">
